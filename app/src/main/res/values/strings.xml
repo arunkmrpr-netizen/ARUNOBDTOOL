@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ARUN OBD PRO</string>
+    <string name="subtitle_diagnostic_suite">Universal Vehicle Diagnostic Suite</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Not Connected</string>
+    <string name="status_connecting">Connecting…</string>
+    <string name="status_unsupported">Hardware Required</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_scanner">Scanner</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_workshop">Workshop</string>
+    <string name="nav_settings">Settings</string>
+    <string name="tile_connect_scanner">Connect Scanner</string>
+    <string name="tile_vehicle_info">Vehicle Info</string>
+    <string name="tile_health_scan">Health Scan</string>
+    <string name="tile_read_dtc">Read Fault Codes</string>
+    <string name="tile_clear_dtc">Clear Fault Codes</string>
+    <string name="tile_live_data">Live Data</string>
+    <string name="tile_graphical_live_data">Graphical Live Data</string>
+    <string name="tile_freeze_frame">Freeze Frame</string>
+    <string name="tile_im_readiness">I/M Readiness</string>
+    <string name="tile_o2_tests">O2 Sensor Tests</string>
+    <string name="tile_obm_tests">On-Board Monitor</string>
+    <string name="tile_ecu_info">ECU Information</string>
+    <string name="tile_reports">Diagnostic Reports</string>
+    <string name="tile_scan_history">Scan History</string>
+    <string name="tile_vehicle_garage">Vehicle Garage</string>
+    <string name="tile_service_records">Service Records</string>
+    <string name="tile_advanced_functions">Advanced Functions</string>
+    <string name="tile_settings">Settings</string>
+    <string name="safety_disclaimer_obd">A zero-DTC scan does not certify safety-critical systems (ABS, SRS, brakes, steering). Always perform physical inspection before road testing.</string>
+    <string name="clear_dtc_warning">Clearing DTCs erases stored fault codes, freeze-frame data, and resets emission readiness monitors. Clearing a code does NOT repair the underlying fault.</string>
+</resources>

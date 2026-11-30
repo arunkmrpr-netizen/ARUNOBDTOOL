@@ -1,0 +1,6 @@
+{
+  "name": "ARUN OBD PRO",
+  "description": "Universal native Android vehicle diagnostic application with OBD-II protocols, hardware compatibility detection, all-system health scans, workshop management, and PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

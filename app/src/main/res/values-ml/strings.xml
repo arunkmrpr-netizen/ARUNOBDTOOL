@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">ARUN OBD PRO</string>
+    <string name="subtitle_diagnostic_suite">യൂണിവേഴ്സൽ വാഹന ഡയഗ്നോസ്റ്റിക് സ്യൂട്ട്</string>
+    <string name="status_connected">കണക്റ്റഡ്</string>
+    <string name="status_disconnected">കണക്റ്റ് ചെയ്തിട്ടില്ല</string>
+    <string name="status_connecting">കണക്റ്റ് ചെയ്യുന്നു…</string>
+    <string name="status_unsupported">ഹാർഡ്‌വെയർ ആവശ്യമാണ്</string>
+    <string name="nav_dashboard">ഡാഷ്ബോർഡ്</string>
+    <string name="nav_scanner">സ്കാനർ</string>
+    <string name="nav_diagnostics">ഡയഗ്നോസ്റ്റിക്സ്</string>
+    <string name="nav_workshop">വർക്ക്ഷോപ്പ്</string>
+    <string name="nav_settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="tile_connect_scanner">സ്കാനർ കണക്റ്റ്</string>
+    <string name="tile_vehicle_info">വാഹന വിവരങ്ങൾ</string>
+    <string name="tile_health_scan">ഹെൽത്ത് സ്കാൻ</string>
+    <string name="tile_read_dtc">ഫോൾട്ട് കോഡുകൾ</string>
+    <string name="tile_clear_dtc">കോഡുകൾ മായ്ക്കുക</string>
+    <string name="tile_live_data">ലൈവ് ഡാറ്റ</string>
+    <string name="tile_graphical_live_data">ഗ്രാഫ് ഡാറ്റ</string>
+    <string name="tile_freeze_frame">ഫ്രീസ് ഫ്രെയിം</string>
+    <string name="tile_im_readiness">I/M റെഡിനസ്</string>
+    <string name="tile_o2_tests">O2 സെൻസർ ടെസ്റ്റ്</string>
+    <string name="tile_obm_tests">ഓൺ-ബോർഡ് മോണിറ്റർ</string>
+    <string name="tile_ecu_info">ECU വിവരങ്ങൾ</string>
+    <string name="tile_reports">PDF റിപ്പോർട്ടുകൾ</string>
+    <string name="tile_scan_history">സ്കാൻ ചരിത്രം</string>
+    <string name="tile_vehicle_garage">വാഹന ഗാരേജ്</string>
+    <string name="tile_service_records">സർവീസ് രേഖകൾ</string>
+    <string name="tile_advanced_functions">അഡ്വാൻസ്ഡ് ഫംഗ്ഷനുകൾ</string>
+    <string name="tile_settings">ക്രമീകരണങ്ങൾ</string>
+    <string name="safety_disclaimer_obd">ഫോൾട്ട് കോഡുകൾ ഇല്ലാത്തത് സുരക്ഷാ സംവിധാനങ്ങൾ (ABS, SRS, ബ്രേക്ക്, സ്റ്റിയറിംഗ്) പൂർണ്ണമായും സുരക്ഷിതമാണെന്ന് ഉറപ്പുനൽകുന്നില്ല. വാഹനം ഓടിക്കുന്നതിന് മുമ്പ് നേരിട്ട് പരിശോധിക്കുക.</string>
+    <string name="clear_dtc_warning">DTC കോഡുകൾ മായ്ക്കുന്നത് സ്റ്റോർ ചെയ്ത ഫോൾട്ട് കോഡുകളും ഫ്രീസ്-ഫ്രെയിം ഡാറ്റയും എമിഷൻ റെഡിനസ് മോണിറ്ററുകളും റീസെറ്റ് ചെയ്യും. കോഡ് മായ്ക്കുന്നത് തകരാർ പരിഹരിക്കില്ല.</string>
+</resources>
